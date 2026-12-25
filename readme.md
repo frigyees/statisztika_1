@@ -6,7 +6,7 @@ Vizsgajegyzet Kói Tamás előadásai alapján a *Statisztika 1* tárgyhoz.
 
 ```bash
 just          # statisztika1.pdf
-just watch    # folyamaatos újrafordítás
+just watch    # folyamatos újrafordítás
 ```
 
 ## Elrendezés
